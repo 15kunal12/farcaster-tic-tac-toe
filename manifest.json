@@ -1,0 +1,22 @@
+{
+  "name": "Tic Tac Toe",
+  "short_name": "TicTacToe",
+  "description": "Play Tic Tac Toe with a friend or AI inside Farcaster.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b10",
+  "theme_color": "#7c5cff",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "farcaster": {
+    "type": "miniapp",
+    "name": "Tic Tac Toe",
+    "home_url": "https://your-app-name.vercel.app/",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Tic Tac Toe</h1>
+    </header>
+
+    <section class="controls">
+      <div class="mode-toggle">
+        <button class="chip active" data-mode="friend">Play with Friend</button>
+        <button class="chip" data-mode="computer">Play with Computer</button>
+      </div>
+
+      <div class="difficulty" id="difficultyRow" hidden>
+        <label>Difficulty:</label>
+        <div class="chip-row">
+          <button class="chip active" data-diff="easy">Easy</button>
+          <button class="chip" data-diff="medium">Medium</button>
+          <button class="chip" data-diff="hard">Hard</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="status">
+      <div id="statusText">X’s turn</div>
+      <button id="restartBtn" class="restart">Restart</button>
+    </section>
+
+    <section class="board">
+      <button class="cell" data-idx="0"></button>
+      <button class="cell" data-idx="1"></button>
+      <button class="cell" data-idx="2"></button>
+      <button class="cell" data-idx="3"></button>
+      <button class="cell" data-idx="4"></button>
+      <button class="cell" data-idx="5"></button>
+      <button class="cell" data-idx="6"></button>
+      <button class="cell" data-idx="7"></button>
+      <button class="cell" data-idx="8"></button>
+    </section>
+
+    <footer class="footer">
+      <small>Responsive version · Works perfectly on all screens</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

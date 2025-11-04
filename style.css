@@ -1,0 +1,156 @@
+:root {
+  --bg: #0b0b10;
+  --panel: #14141b;
+  --muted: #8a8aa0;
+  --text: #f5f7ff;
+  --brand: #7c5cff;
+  --x: #4ad1ff;
+  --o: #ffd36e;
+  --win: #37d67a;
+  --grid: #222231;
+  --chip: #1d1d27;
+  --chip-active: #2a2340;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* Central layout container */
+.app {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+}
+.header h1 {
+  font-size: clamp(1.4rem, 2vw + 1rem, 2rem);
+  margin: 0;
+}
+
+/* Controls */
+.controls {
+  background: var(--panel);
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mode-toggle,
+.chip-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+}
+
+.chip {
+  background: var(--chip);
+  border: 1px solid #2a2a3a;
+  border-radius: 999px;
+  padding: 10px;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.chip.active {
+  background: var(--chip-active);
+  border-color: var(--brand);
+}
+.chip:active {
+  transform: scale(0.96);
+}
+
+.difficulty label {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Status bar */
+.status {
+  background: var(--panel);
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.restart {
+  background: var(--brand);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Board */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.cell {
+  aspect-ratio: 1 / 1;
+  background: #101018;
+  border: 1px solid var(--grid);
+  border-radius: 14px;
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  font-weight: 900;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s ease;
+}
+.cell:active {
+  transform: scale(0.97);
+}
+.cell.x {
+  color: var(--x);
+}
+.cell.o {
+  color: var(--o);
+}
+.cell.win {
+  outline: 2px solid var(--win);
+  box-shadow: 0 0 10px var(--win);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: auto;
+}
+
+/* Large screens: center app but don’t stretch */
+@media (min-width: 768px) {
+  body {
+    background: radial-gradient(circle at center, #14141b, #0b0b10);
+  }
+}
