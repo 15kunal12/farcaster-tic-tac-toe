@@ -16,7 +16,8 @@
   "farcaster": {
     "type": "miniapp",
     "name": "Tic Tac Toe",
-    "home_url": "https://your-app-name.vercel.app/",
+    "home_url": "https://farcaster-tic-tac-toe-three.vercel.app/",
     "version": "1.0.0"
   }
 }
+
